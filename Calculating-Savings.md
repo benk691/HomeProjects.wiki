@@ -6,6 +6,7 @@ The equation is as follows:
 
 Here are all the cases for why this works:
 
+```python
 			if actualSavings < Decimal("0.00") and budgetSavings > Decimal("0.00"):
 				# (-) - (+) = (ie: -8000 - 7000 = -15000)
 				diff = actualSavings - budgetSavings
@@ -35,3 +36,4 @@ Here are all the cases for why this works:
 			if actualSavings > Decimal("0.00") and budgetSavings = Decimal("0.00"):
 				# (+) - (0) = (ie: 8000 - 0 = 8000) [add up to the correct amount]
 				diff = actualSavings - budgetSavings
+```
