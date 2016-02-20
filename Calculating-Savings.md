@@ -11,7 +11,7 @@ if actualSavings < Decimal("0.00") and budgetSavings > Decimal("0.00"):
 	# (-) - (+) = (ie: -8000 - 7000 = -15000)
 	diff = actualSavings - budgetSavings
 if actualSavings < Decimal("0.00") and budgetSavings < Decimal("0.00"):
-	# (-) - (-) = (-) + (+) (ie: -8000 - -7000 = -1000, -7000 - -8000 = 1000) (TODO: FIX?)
+	# (-) - (-) = (-) + (+) (ie: -8000 - -7000 = -1000, -7000 - -8000 = 1000)
 	diff = actualSavings - budgetSavings
 if actualSavings < Decimal("0.00") and budgetSavings = Decimal("0.00"):
 	# (-) - (0) = (ie: -8000 - 0 = -8000)
